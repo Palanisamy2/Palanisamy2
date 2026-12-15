@@ -26,20 +26,26 @@
 <br/>
 
 <!-- Captain Bio + Animated Developer GIF -->
+<!-- Captain's Log + Custom Wanted Poster -->
 <table>
   <tr>
-    <td width="64%" valign="top">
-      <h3>👒 Captain's Log — About Me</h3>
+    <td width="62%" valign="top">
+      <h3>☠️ Straw Hat Dev — Captain's Log</h3>
       <ul>
-        <li>🏴‍☠️ <b>Current Voyage:</b> Building scalable full-stack web apps with <b>React, Node.js, and PostgreSQL</b>.</li>
-        <li>🧭 <b>Navigation:</b> Deploying cloud infrastructure and APIs on <b>AWS</b>.</li>
-        <li>🏝️ <b>Home Island:</b> Salem, Tamil Nadu, India.</li>
-        <li>⚔️ <b>Devil Fruit Power:</b> Turning complex backend logic and clean UI into fast web experiences.</li>
-        <li>📜 <b>Bounty Poster:</b> <a href="https://soft-sawine-03af50.netlify.app/#home"><b>View My Live Portfolio</b></a></li>
+        <li>⚓ <b>Current Arc:</b> Architecting scalable full-stack web apps with <b>React, Node.js & PostgreSQL</b>.</li>
+        <li>🧭 <b>Log Pose Target:</b> Mastering cloud deployments & microservices on <b>AWS</b>.</li>
+        <li>🏝️ <b>Origin Island:</b> Salem, Tamil Nadu — East Blue of the Tech World.</li>
+        <li>🔥 <b>Devil Fruit (Code-Code no Mi):</b> Transforming complex APIs and clean UI into production-ready experiences.</li>
+        <li>💰 <b>Current Bounty:</b> <code>฿ 3,000,000,000</code> (Emperor of Full-Stack)</li>
+        <li>🗺️ <b>Treasure Map:</b> <a href="https://soft-sawine-03af50.netlify.app/#home"><b>Explore My Live Portfolio</b></a></li>
       </ul>
+      <br/>
+      <div align="center">
+        <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=16&duration=2200&pause=800&color=D97706&center=true&vCenter=true&width=420&lines=%F0%9F%92%B0+BOUNTY%3A+%E0%B8%BF+3%2C000%2C000%2C000+-;%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F+DEAD+OR+ALIVE+%E2%80%94+PALANISAMY;%E2%9A%94%EF%B8%8F+EMPEROR+OF+THE+FULL-STACK+SEAS" alt="Animated Bounty" />
+      </div>
     </td>
-    <td width="36%" align="center">
-      <img src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" width="240" alt="Coding Animation" />
+    <td width="38%" align="center">
+      <img src="./wanted-poster.png" width="230" alt="Palanisamy Wanted Poster" />
     </td>
   </tr>
 </table>
