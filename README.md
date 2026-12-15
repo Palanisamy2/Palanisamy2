@@ -1,11 +1,13 @@
 <!-- Custom One Piece Title Banner -->
 <div align="center">
-  <img src="./onepiece-banner.png" alt="Palanisamy One Piece Banner" width="100%" />
+  <img src="https://i.ibb.co/68032fWb/onepiece-banner.png" alt="Palanisamy One Piece Banner" width="100%" />
 </div>
 
 <!-- Animated Typing Subtitle -->
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=21&duration=2500&pause=1000&color=0EA5E9&center=true&vCenter=true&width=680&lines=%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F+Sailing+the+Grand+Line+of+Full-Stack+Development!;%E2%9A%93+Captain+of+ReactJS%2C+Node.js%2C+Express+%26+PostgreSQL;%E2%9A%A1+Forging+Scalable+Web+Apps+in+the+New+World;%F0%9F%97%BA%EF%B8%8F+Clean+Code+Navigator+%26+AWS+Cloud+Explorer" alt="Typing SVG" />
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=20&duration=2500&pause=1000&color=0EA5E9&center=true&vCenter=true&width=650&lines=%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F+Sailing+the+Grand+Line+of+Full-Stack+Development!;%E2%9A%93+Captain+of+ReactJS%2C+Node.js%2C+Express+%26+PostgreSQL;%E2%9A%A1+Forging+Scalable+Web+Apps+in+the+New+World;%F0%9F%97%BA%EF%B8%8F+Clean+Code+Navigator+%26+AWS+Cloud+Explorer" alt="Typing SVG" />
+  </a>
 </div>
 
 <!-- Bounty & Log Pose Links -->
@@ -23,7 +25,7 @@
 
 <br/>
 
-<!-- Pirate Captain Bio + Working Coding GIF -->
+<!-- Captain Bio + Animated Developer GIF -->
 <table>
   <tr>
     <td width="64%" valign="top">
@@ -41,3 +43,57 @@
     </td>
   </tr>
 </table>
+
+<br/>
+
+<!-- Tech Stack -->
+<h2 align="center">⚔️ Devil Fruit & Haki Arsenal (Tech Stack)</h2>
+
+<div align="center">
+  <p><b>🎨 Frontend Haki</b></p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite&theme=dark" />
+  </a>
+
+  <p><b>⚙️ Backend & Database Core</b></p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mysql&theme=dark" />
+  </a>
+
+  <p><b>☁️ Shipwright & Cloud Tools</b></p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=aws,postman,git,github,vscode&theme=dark" />
+  </a>
+</div>
+
+<br/>
+
+<!-- GitHub Stats -->
+<h2 align="center">💰 Pirate Bounty & Stats</h2>
+
+<div align="center">
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=Palanisamy2&show_icons=true&hide_border=true&bg_color=1a0505&title_color=fbbf24&icon_color=ef4444&text_color=fef3c7" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Palanisamy2&layout=compact&hide_border=true&bg_color=1a0505&title_color=fbbf24&text_color=fef3c7" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Palanisamy2&hide_border=true&background=1a0505&stroke=b45309&ring=ef4444&fire=fbbf24&currStreakLabel=fbbf24&sideLabels=fef3c7&currStreakNum=ffffff&sideNums=ffffff&dates=fde68a" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+<!-- Contribution Activity -->
+<h2 align="center">📈 Contribution Activity</h2>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Palanisamy2&bg_color=1a0505&color=fbbf24&line=ef4444&point=fbbf24&area=true&hide_border=true" width="95%" />
+</div>
+
+<br/>
+
+<!-- Contribution Snake -->
+<h2 align="center">🐍 Contribution Snake</h2>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="Snake animation" />
+</div>
