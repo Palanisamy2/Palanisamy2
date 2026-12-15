@@ -49,14 +49,28 @@
 
 <br/>
 
-<!-- One Piece Grand Line Tech, Voyage & Sea King Board -->
+<!-- SECTION 1: Devil Fruit & Haki Arsenal (Tech Stack) -->
 <div align="center">
-  <img src="./grandline-dashboard.png" alt="Grand Line Devil Fruit & Tech Haki Dashboard" width="100%" />
+  <img src="./tech-haki-arsenal.svg" alt="Devil Fruit & Haki Arsenal (Tech Stack)" width="100%" />
 </div>
 
 <br/>
 
-<!-- GitHub Stats -->
+<!-- SECTION 2: Grand Line Voyage (Contribution Activity) -->
+<div align="center">
+  <img src="./grandline-voyage.svg" alt="Grand Line Voyage (Contribution Activity)" width="100%" />
+</div>
+
+<br/>
+
+<!-- SECTION 3: Sea King Contribution Archipelago -->
+<div align="center">
+  <img src="./seaking-archipelago.svg" alt="Sea King Contribution Archipelago" width="100%" />
+</div>
+
+<br/>
+
+<!-- Pirate Bounty & Stats -->
 <h2 align="center">💰 Pirate Bounty & Stats</h2>
 
 <div align="center">
