@@ -49,23 +49,72 @@
 
 <br/>
 
-<!-- SECTION 1: Devil Fruit & Haki Arsenal (Tech Stack) -->
+<!-- SECTION 1: Straw Hat Crew & Devil Fruit Arsenal -->
+<h2 align="center">🍓 Straw Hat Crew &amp; Devil Fruit Arsenal</h2>
+
 <div align="center">
-  <img src="./tech-haki-arsenal.svg" alt="Devil Fruit & Haki Arsenal (Tech Stack)" width="100%" />
+
+### 👒 Luffy &amp; Nami — Frontend &amp; UI Navigation (*Gomu Gomu* + *Clima-Tact*)
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=FFD62E" />
+</p>
+
+### ⚔️ Zoro &amp; Sanji — Backend &amp; API Kitchen (*Santoryu* + *Diable Jambe*)
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+</p>
+
+### 🏺 Robin &amp; Chopper — Poneglyph Archives &amp; Core Memory (*Hana Hana* + *Hito Hito*)
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+</p>
+
+### 🔧 Franky, Usopp &amp; Jinbe — Shipwright, Sniper &amp; Helmsman (*Suna Suna / Cloud Seas*)
+<p>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+</p>
+
 </div>
 
 <br/>
 
 <!-- SECTION 2: Grand Line Voyage (Contribution Activity) -->
+<h2 align="center">🧭 Grand Line Voyage — Contribution Activity</h2>
+
+<p align="center">
+  <b>⚓ East Blue → 🏜️ Alabasta → 🌊 Water 7 → 🏮 Wano → 🏴‍☠️ Laugh Tale</b>
+</p>
+
 <div align="center">
-  <img src="./grandline-voyage.svg" alt="Grand Line Voyage (Contribution Activity)" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Palanisamy2&theme=tokyonight" width="95%" alt="Grand Line Voyage Activity" />
 </div>
 
 <br/>
 
 <!-- SECTION 3: Sea King Contribution Archipelago -->
+<h2 align="center">🐉 Sea King Contribution Archipelago</h2>
+
+<p align="center">
+  <i>🌊 Roaming Sea Kings guard the commit islands across the Calm Belt &amp; New World seas</i>
+</p>
+
 <div align="center">
-  <img src="./seaking-archipelago.svg" alt="Sea King Contribution Archipelago" width="100%" />
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="Sea King Contribution Grid" />
 </div>
 
 <br/>
