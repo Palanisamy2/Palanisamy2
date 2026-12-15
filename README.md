@@ -1,66 +1,64 @@
-<!-- Animated Wave Header -->
+<!-- One Piece Animated Wave Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e1b4b,100:312e81&height=220&section=header&text=Palanisamy%20M&fontSize=55&fontColor=38bdf8&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20React%20%E2%80%A2%20Node.js%20%E2%80%A2%20PostgreSQL%20%E2%80%A2%20AWS&descAlignY=60&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=shark&color=0:1a0505,50:7f1d1d,100:b45309&height=230&section=header&text=%E2%98%A0%EF%B8%8F%20Palanisamy%20M&fontSize=52&fontColor=fbbf24&animation=twinkling&fontAlignY=40&desc=King%20of%20Full-Stack%20Pirates%20%7C%20React%20%E2%80%A2%20Node.js%20%E2%80%A2%20PostgreSQL%20%E2%80%A2%20AWS&descAlignY=63&descSize=17" width="100%" />
 </div>
 
-<!-- Animated Typing Subtitle -->
+<!-- Working Typing SVG (One Piece Edition) -->
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=650&lines=👋+Hey%2C+I'm+Palanisamy!;🚀+Building+Scalable+Full-Stack+Web+Apps;⚡+ReactJS+%7C+Node.js+%7C+Express+%7C+PostgreSQL;☁️+Cloud+Enthusiast+%26+Clean+Code+Advocate" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=21&duration=2500&pause=1000&color=FBBF24&center=true&vCenter=true&width=680&lines=%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F+Sailing+the+Grand+Line+of+Full-Stack+Development!;%E2%9A%93+Captain+of+ReactJS%2C+Node.js%2C+Express+%26+PostgreSQL;%E2%9A%A1+Forging+Scalable+Web+Apps+in+the+New+World;%F0%9F%97%BA%EF%B8%8F+Clean+Code+Navigator+%26+AWS+Cloud+Explorer" alt="Typing SVG" />
 </div>
 
-<!-- Social & Portfolio Links -->
+<!-- Bounty & Log Pose Links -->
 <div align="center">
   <a href="https://soft-sawine-03af50.netlify.app/#home" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" />
+    <img src="https://img.shields.io/badge/Log_Pose_(Portfolio)-7F1D1D?style=for-the-badge&logo=safari&logoColor=FBBF24" />
   </a>
   <a href="https://www.linkedin.com/in/palanisamy-m-23a5a72b7" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/Den_Den_Mushi_(LinkedIn)-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/Palanisamy2?tab=followers" target="_blank">
-    <img src="https://img.shields.io/github/followers/Palanisamy2?label=Follow&style=for-the-badge&color=1E1B4B&logo=github" />
+    <img src="https://img.shields.io/github/followers/Palanisamy2?label=Crew_Members&style=for-the-badge&color=B45309&logo=github" />
   </a>
 </div>
 
 <br/>
 
-<!-- About Me + Animated Coding GIF -->
+<!-- Pirate Captain Bio + One Piece GIF -->
 <table>
   <tr>
-    <td width="62%" valign="top">
-      <h3>👨‍💻 About Me</h3>
+    <td width="64%" valign="top">
+      <h3>👒 Captain's Log — About Me</h3>
       <ul>
-        <li>🔭 Currently building scalable full-stack web applications with <b>React, Node.js, and PostgreSQL</b>.</li>
-        <li>🌱 Exploring cloud architecture and deployments on <b>AWS</b>.</li>
-        <li>📍 Based in <b>Salem, Tamil Nadu, India</b>.</li>
-        <li>💡 Passionate about clean UI/UX, REST APIs, and modern JavaScript ecosystems.</li>
-        <li>🌐 Check out my work at <a href="https://soft-sawine-03af50.netlify.app/#home"><b>My Portfolio</b></a>.</li>
+        <li>🏴‍☠️ <b>Current Voyage:</b> Building scalable full-stack web apps with <b>React, Node.js, and PostgreSQL</b>.</li>
+        <li>🧭 <b>Navigation:</b> Deploying cloud infrastructure and APIs on <b>AWS</b>.</li>
+        <li>🏝️ <b>Home Island:</b> Salem, Tamil Nadu, India.</li>
+        <li>⚔️ <b>Devil Fruit Power:</b> Turning complex backend logic and clean UI into fast web experiences.</li>
+        <li>📜 <b>Bounty Poster:</b> <a href="https://soft-sawine-03af50.netlify.app/#home"><b>View My Live Portfolio</b></a></li>
       </ul>
     </td>
-    <td width="38%" align="center">
-      <img src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" width="260" alt="Coding Animation" />
+    <td width="36%" align="center">
+      <img src="https://media.tenor.com/2roX3uxz_68AAAAM/luffy-one-piece.gif" width="240" alt="Luffy One Piece GIF" />
     </td>
   </tr>
 </table>
 
 <br/>
 
-<!-- Animated / Glowing Tech Stack -->
-<h2 align="center">⚡ Tech Stack & Tools</h2>
+<!-- Tech Stack Arsenal -->
+<h2 align="center">⚔️ Devil Fruit & Haki Arsenal (Tech Stack)</h2>
 
 <div align="center">
-  <p><b>🎨 Frontend</b></p>
+  <p><b>🎨 Frontend Haki</b></p>
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite&theme=dark" />
   </a>
 
-  <p><b>⚙️ Backend & Databases</b></p>
+  <p><b>⚙️ Backend & Database Core</b></p>
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mysql&theme=dark" />
   </a>
 
-  <p><b>☁️ Cloud & Dev Tools</b></p>
+  <p><b>☁️ Shipwright & Cloud Tools</b></p>
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=aws,postman,git,github,vscode&theme=dark" />
   </a>
@@ -68,37 +66,37 @@
 
 <br/>
 
-<!-- GitHub Analytics Dashboard -->
-<h2 align="center">📊 GitHub Analytics</h2>
+<!-- GitHub Bounty Stats -->
+<h2 align="center">💰 Pirate Bounty & Stats</h2>
 
 <div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=Palanisamy2&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&icon_color=a855f7&text_color=e2e8f0" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Palanisamy2&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=e2e8f0" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=Palanisamy2&show_icons=true&hide_border=true&bg_color=1a0505&title_color=fbbf24&icon_color=ef4444&text_color=fef3c7" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Palanisamy2&layout=compact&hide_border=true&bg_color=1a0505&title_color=fbbf24&text_color=fef3c7" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Palanisamy2&theme=tokyonight&hide_border=true&background=0f172a&stroke=38bdf8&ring=a855f7&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak" />
-</div>
-
-<br/>
-
-<!-- Animated Activity Graph -->
-<h2 align="center">📈 Contribution Activity</h2>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Palanisamy2&bg_color=0f172a&color=38bdf8&line=a855f7&point=38bdf8&area=true&hide_border=true" width="95%" />
+  <img src="https://streak-stats.demolab.com?user=Palanisamy2&hide_border=true&background=1a0505&stroke=b45309&ring=ef4444&fire=fbbf24&currStreakLabel=fbbf24&sideLabels=fef3c7&currStreakNum=ffffff&sideNums=ffffff&dates=fde68a" alt="GitHub Streak" />
 </div>
 
 <br/>
 
-<!-- Contributions Snake -->
-<h2 align="center">🐍 Contribution Snake</h2>
+<!-- Working Contribution Graph -->
+<h2 align="center">🗺️ Grand Line Voyage (Contribution Graph)</h2>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Palanisamy2/Palanisamy2/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Palanisamy2&theme=solarized_dark" width="95%" />
 </div>
 
-<!-- Animated Wave Footer -->
+<br/>
+
+<!-- Working Contributions Snake -->
+<h2 align="center">🐍 Sea King Contribution Snake</h2>
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:312e81,50:1e1b4b,100:0f172a&height=120&section=footer" width="100%" />
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="Snake animation" />
+</div>
+
+<!-- One Piece Wave Footer -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=shark&color=0:b45309,50:7f1d1d,100:1a0505&height=120&section=footer" width="100%" />
 </div>
