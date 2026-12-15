@@ -1,6 +1,6 @@
 <!-- Custom One Piece Title Banner -->
 <div align="center">
-  <img src="./onepiece-banner.svg" alt="Palanisamy One Piece Banner" width="100%" />
+  <img src="./Onepiece-banner.svg" alt="Palanisamy One Piece Banner" width="100%" />
 </div>
 
 <!-- Animated Typing Subtitle -->
