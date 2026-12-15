@@ -44,9 +44,9 @@
         <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=16&duration=2200&pause=800&color=D97706&center=true&vCenter=true&width=420&lines=%F0%9F%92%B0+BOUNTY%3A+%E0%B8%BF+3%2C000%2C000%2C000+-;%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F+DEAD+OR+ALIVE+%E2%80%94+PALANISAMY;%E2%9A%94%EF%B8%8F+EMPEROR+OF+THE+FULL-STACK+SEAS" alt="Animated Bounty" />
       </div>
     </td>
-    <td width="38%" align="center">
-      <img src="./wanted-poster.png" width="230" alt="Palanisamy Wanted Poster" />
-    </td>
+   <td width="38%" align="center">
+  <img src="./wanted-poster.svg" width="250" alt="Palanisamy Living Wanted Poster" />
+</td>
   </tr>
 </table>
 
