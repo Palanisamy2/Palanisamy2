@@ -1,12 +1,12 @@
 <!-- Custom One Piece Title Banner -->
-<div align="center">
+<p align="center">
   <img src="./Onepiece-banner.svg" alt="Palanisamy One Piece Banner" width="100%" />
-</div>
+</p>
 
 <!-- Animated Typing Subtitle -->
-<div align="center">
+<p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=21&duration=2500&pause=1000&color=0EA5E9&center=true&vCenter=true&width=680&lines=%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F+Sailing+the+Grand+Line+of+Full-Stack+Development!;%E2%9A%93+Captain+of+ReactJS%2C+Node.js%2C+Express+%26+PostgreSQL;%E2%9A%A1+Forging+Scalable+Web+Apps+in+the+New+World;%F0%9F%97%BA%EF%B8%8F+Clean+Code+Navigator+%26+AWS+Cloud+Explorer" alt="Typing SVG" />
-</div>
+</p>
 
 <!-- Bounty & Log Pose Links -->
 <div align="center">
